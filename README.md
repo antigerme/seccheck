@@ -1,6 +1,6 @@
 # SecCheck - Scanner de Vulnerabilidades NVD/OSS (OWASP Dependency-Check)
 
-O **SecCheck** é uma aplicação corporativa robusta construída para auxiliar equipes de Segurança da Informação. A aplicação permite que usuários façam o upload de arquivos `.jar`, `.war` ou `.ear` via interface web e automaticamente roda o motor do **OWASP Dependency-Check Core** de forma embarcada e concorrente, exibindo o status de progresso ao vivo na tela e disponibilizando o relatório final (HTML) para download.
+O **SecCheck** é um projeto pessoal, feito para auxiliar equipes de Segurança da Informação. A aplicação permite que usuários façam o upload de arquivos `.jar`, `.war` ou `.ear` via interface web e automaticamente roda o motor do **OWASP Dependency-Check Core** de forma embarcada e concorrente, exibindo o status de progresso ao vivo na tela e disponibilizando o relatório final (HTML) para download.
 
 ---
 
